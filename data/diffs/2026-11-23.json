@@ -1,0 +1,545 @@
+{
+  "date": "2026-11-23",
+  "previousDate": "2026-11-16",
+  "diffs": [
+    {
+      "competitorId": "www-tullylegal-com",
+      "newUrls": [
+        {
+          "url": "https://www.tullylegal.com/resources/articles/co-parenting-tips-for-a-joyful-holiday-season/",
+          "lastmod": "2026-11-17T13:06:18+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/resources/articles/social-media-risks-for-military-before-and-after-election-season/",
+          "lastmod": "2026-11-18T13:44:16+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/resources/articles/what-to-know-as-congress-moves-to-block-opms-federal-employee-nondisclosure-requirements/",
+          "lastmod": "2026-11-23T13:48:00+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/jobs/attorney-428/",
+          "lastmod": "2026-10-28T14:32:20+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/jobs/attorney-429/",
+          "lastmod": "2026-10-28T14:33:37+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/jobs/attorney-431/",
+          "lastmod": "2026-10-28T14:35:56+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/jobs/attorney-432/",
+          "lastmod": "2026-10-28T14:37:11+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/jobs/practice-administrator-legal-operations-445/",
+          "lastmod": "2026-11-18T15:19:00+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/jobs/business-operations-manager-446/",
+          "lastmod": "2026-11-18T20:13:59+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/attorneys/nicholas-radom/",
+          "lastmod": "2026-11-23T18:37:40+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/our-firm/news/san-diego-source-announces-steve-herricks-promotion-to-managing-partner-of-tully-rinckey-pllcs-san-diego-office/",
+          "lastmod": "2023-04-24T16:50:12+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/our-firm/news/2000-pounds-of-turkey-given-out-for-annual-turkeys-for-veterans/",
+          "lastmod": "2026-11-17T13:58:29+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/our-firm/news/years-long-school-record-mix-up-over-identical-names-led-to-cps-visit-colonie-mom-says/",
+          "lastmod": "2026-11-17T14:01:15+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/our-firm/news/regular-tech-bros-are-worried-about-honeypots/",
+          "lastmod": "2026-11-20T13:35:37+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/our-firm/news/staffing-gap-in-rpi-title-ix-office-sparks-calls-for-changes-after-rape-report/",
+          "lastmod": "2026-11-23T14:17:06+00:00"
+        }
+      ],
+      "removedUrls": [
+        {
+          "url": "https://www.tullylegal.com/jobs/attorney-389/",
+          "lastmod": "2026-09-17T20:30:57+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/jobs/attorney-392/",
+          "lastmod": "2026-09-18T12:50:52+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/jobs/legal-assistant-404/",
+          "lastmod": "2026-10-08T13:35:04+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/jobs/legal-assistant-375/",
+          "lastmod": "2026-11-12T21:01:24+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/jobs/practice-administrator-operations-443/",
+          "lastmod": "2026-11-13T15:02:43+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/jobs/legal-assistant-444/",
+          "lastmod": "2026-11-13T15:09:43+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/attorneys/james-jackson/",
+          "lastmod": "2025-11-07T13:58:13+00:00"
+        }
+      ],
+      "updatedUrls": [
+        {
+          "url": "https://www.tullylegal.com/resources/articles/",
+          "lastmod": "2026-11-23T13:48:00+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/resources/articles/are-non-compete-clauses-enforceable-in-maryland-what-to-look-for-before-you-sign/",
+          "lastmod": "2026-11-16T20:28:19+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/jobs/",
+          "lastmod": "2026-11-19T19:40:49+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/jobs/consult-attorney-422/",
+          "lastmod": "2026-11-19T19:40:48+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/jobs/consult-attorney-420/",
+          "lastmod": "2026-11-19T19:40:49+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/attorneys/",
+          "lastmod": "2026-11-23T18:37:40+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/attorneys/sam-kinslow/",
+          "lastmod": "2026-11-19T15:36:29+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/attorneys/gabrielle-armer/",
+          "lastmod": "2026-11-19T16:07:57+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/attorneys/brandan-c-parks/",
+          "lastmod": "2026-11-19T16:35:13+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/attorneys/carol-a-crossett/",
+          "lastmod": "2026-11-19T16:44:14+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/attorneys/elaine-vadas-hamdan/",
+          "lastmod": "2026-11-19T18:46:24+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/attorneys/ira-k-rushing/",
+          "lastmod": "2026-11-19T18:50:44+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/attorneys/jennifer-m-deteso/",
+          "lastmod": "2026-11-19T18:56:05+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/attorneys/joseph-b-vogt/",
+          "lastmod": "2026-11-19T19:01:55+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/attorneys/joshua-carter/",
+          "lastmod": "2026-11-19T19:10:32+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/attorneys/kennedy-s-kimble/",
+          "lastmod": "2026-11-19T19:15:32+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/attorneys/lauren-garcia/",
+          "lastmod": "2026-11-19T19:26:50+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/attorneys/marc-avila/",
+          "lastmod": "2026-11-19T19:30:57+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/attorneys/michele-marianna-bonsignore-m-s-w/",
+          "lastmod": "2026-11-19T19:36:13+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/attorneys/pamela-fuller/",
+          "lastmod": "2026-11-19T19:42:27+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/attorneys/samantha-dugan/",
+          "lastmod": "2026-11-19T19:49:14+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/attorneys/sharuk-amra/",
+          "lastmod": "2026-11-19T20:00:01+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/attorneys/tia-williams/",
+          "lastmod": "2026-11-19T20:02:12+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/attorneys/tiffany-morgan/",
+          "lastmod": "2026-11-19T20:07:48+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/attorneys/alexander-s-jazembak/",
+          "lastmod": "2026-11-19T20:15:45+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/attorneys/allen-a-shoikhetbrod/",
+          "lastmod": "2026-11-19T20:19:15+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/attorneys/allison-r-weber-esq/",
+          "lastmod": "2026-11-19T20:23:41+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/attorneys/amanda-smith/",
+          "lastmod": "2026-11-19T20:27:25+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/attorneys/anthony-j-kuhn/",
+          "lastmod": "2026-11-19T20:33:18+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/attorneys/ashleigh-rousseau/",
+          "lastmod": "2026-11-19T20:47:41+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/attorneys/barbara-j-king/",
+          "lastmod": "2026-11-19T20:49:20+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/attorneys/benjamin-i-westerman/",
+          "lastmod": "2026-11-19T20:53:13+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/attorneys/bre-moland/",
+          "lastmod": "2026-11-19T21:43:57+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/attorneys/bridgette-woodford/",
+          "lastmod": "2026-11-19T21:46:23+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/attorneys/brigadier-general-ret-harris-jay-kline/",
+          "lastmod": "2026-11-19T21:50:25+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/attorneys/brittany-d-forrester/",
+          "lastmod": "2026-11-19T22:01:18+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/attorneys/caroline-alder/",
+          "lastmod": "2026-11-19T22:04:30+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/attorneys/chad-lennon/",
+          "lastmod": "2026-11-19T22:08:56+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/attorneys/cheri-cannon/",
+          "lastmod": "2026-11-19T22:10:59+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/attorneys/cory-missell/",
+          "lastmod": "2026-11-19T22:21:09+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/attorneys/dan-meyer/",
+          "lastmod": "2026-11-20T13:51:26+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/attorneys/derrick-hogan/",
+          "lastmod": "2026-11-20T13:53:46+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/attorneys/dolapo-oshin/",
+          "lastmod": "2026-11-20T13:55:41+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/attorneys/donald-o-chesworth/",
+          "lastmod": "2026-11-20T14:03:13+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/attorneys/donna-williams-rucker/",
+          "lastmod": "2026-11-20T14:04:59+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/attorneys/elizabeth-bellar/",
+          "lastmod": "2026-11-20T14:07:31+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/attorneys/eric-duncan/",
+          "lastmod": "2026-11-20T14:26:18+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/attorneys/evangelos-dentes/",
+          "lastmod": "2026-11-20T14:29:59+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/attorneys/greg-t-rinckey/",
+          "lastmod": "2026-11-20T14:31:38+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/attorneys/hannah-lildharrie/",
+          "lastmod": "2026-11-20T14:34:42+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/attorneys/heather-tenney/",
+          "lastmod": "2026-11-20T14:38:40+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/attorneys/hope-sage/",
+          "lastmod": "2026-11-20T14:50:00+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/attorneys/jared-cook/",
+          "lastmod": "2026-11-20T14:55:42+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/attorneys/jeremy-d-allen/",
+          "lastmod": "2026-11-20T14:58:41+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/attorneys/jonathan-gonzalez/",
+          "lastmod": "2026-11-20T15:01:42+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/attorneys/joseph-d-wilkinson-ii/",
+          "lastmod": "2026-11-20T15:09:48+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/attorneys/lachlan-mckinion/",
+          "lastmod": "2026-11-20T15:11:22+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/attorneys/laura-vincent-esq/",
+          "lastmod": "2026-11-20T15:12:59+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/attorneys/lauren-sheeley/",
+          "lastmod": "2026-11-20T15:17:16+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/attorneys/mathew-b-tully/",
+          "lastmod": "2026-11-20T15:18:35+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/attorneys/matthew-p-ricci/",
+          "lastmod": "2026-11-20T15:21:39+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/attorneys/matthew-winchell/",
+          "lastmod": "2026-11-20T15:25:03+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/attorneys/michael-c-fallings/",
+          "lastmod": "2026-11-20T15:31:42+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/attorneys/michael-goldstein/",
+          "lastmod": "2026-11-20T15:34:29+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/attorneys/michael-j-belsky/",
+          "lastmod": "2026-11-20T15:38:48+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/attorneys/michael-james-yadanza/",
+          "lastmod": "2026-11-20T15:45:30+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/attorneys/michael-w-macomber/",
+          "lastmod": "2026-11-20T15:52:23+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/attorneys/michelle-alvarado-salermo/",
+          "lastmod": "2026-11-20T15:54:57+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/attorneys/nancy-c-nissen/",
+          "lastmod": "2026-11-20T18:26:05+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/attorneys/nicholas-a-marricco/",
+          "lastmod": "2026-11-20T18:31:02+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/attorneys/nora-ezzat-cozzillio/",
+          "lastmod": "2026-11-20T18:32:36+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/attorneys/paul-friener/",
+          "lastmod": "2026-11-20T18:36:22+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/attorneys/pamela-j-branch/",
+          "lastmod": "2026-11-20T18:38:19+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/attorneys/renee-maron/",
+          "lastmod": "2026-11-20T18:43:34+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/attorneys/richard-m-liebman/",
+          "lastmod": "2026-11-20T18:49:47+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/attorneys/robert-l-estes/",
+          "lastmod": "2026-11-20T18:54:26+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/attorneys/roger-d-locklear/",
+          "lastmod": "2026-11-20T18:56:03+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/attorneys/ryan-c-green/",
+          "lastmod": "2026-11-20T19:03:25+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/attorneys/ryan-nerney/",
+          "lastmod": "2026-11-20T19:06:25+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/attorneys/saalim-abdul-carter/",
+          "lastmod": "2026-11-20T19:08:50+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/attorneys/salvatore-agosta/",
+          "lastmod": "2026-11-20T19:12:46+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/attorneys/sean-c-timmons/",
+          "lastmod": "2026-11-20T19:18:15+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/attorneys/stephen-m-jewell/",
+          "lastmod": "2026-11-20T19:22:47+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/attorneys/stephanie-rapp-tully/",
+          "lastmod": "2026-11-20T19:24:24+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/attorneys/thomas-p-setser/",
+          "lastmod": "2026-11-20T19:25:52+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/attorneys/steven-j-kramer/",
+          "lastmod": "2026-11-20T19:54:53+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/attorneys/thomas-parsons/",
+          "lastmod": "2026-11-20T20:05:41+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/attorneys/jennifer-scarbrough/",
+          "lastmod": "2026-11-20T20:07:17+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/attorneys/tristin-ralph/",
+          "lastmod": "2026-11-20T20:09:19+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/attorneys/william-a-hudson-jr/",
+          "lastmod": "2026-11-20T20:12:01+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/attorneys/zachary-bosak/",
+          "lastmod": "2026-11-20T20:14:25+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/our-firm/events/",
+          "lastmod": "2026-11-23T14:13:23+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/our-firm/events/new-virginia-workplace-protections-how-recent-laws-may-impact-your-rights/",
+          "lastmod": "2026-11-16T20:16:10+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/our-firm/events/understanding-the-differences-between-clearances-public-trusts-and-suitability-determinations-2/",
+          "lastmod": "2026-11-16T20:22:33+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/our-firm/events/firearm-laws-in-new-york-state/",
+          "lastmod": "2026-11-17T20:30:42+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/our-firm/events/war-stories-from-prior-court-martial-trials-with-full-acquittals-3/",
+          "lastmod": "2026-11-17T20:41:07+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/our-firm/events/manifestation-determinations-reviews-what-parents-need-to-know/",
+          "lastmod": "2026-11-17T20:44:09+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/our-firm/events/cle-introduction-to-estate-planning-3/",
+          "lastmod": "2026-11-17T20:46:11+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/our-firm/events/how-to-beat-a-performance-improvement-plan-pip-in-texas-3/",
+          "lastmod": "2026-11-17T20:47:59+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/our-firm/events/security-executive-agent-directive-sead-4-what-you-need-to-know/",
+          "lastmod": "2026-11-17T20:53:46+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/our-firm/events/navigating-child-custody-relocation-in-new-york-3/",
+          "lastmod": "2026-11-17T20:55:54+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/our-firm/events/war-stories-from-litigating-userra-cases-across-federal-courts-coast-to-coast/",
+          "lastmod": "2026-11-19T14:08:09+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/our-firm/events/completing-the-sf-86-2026/",
+          "lastmod": "2026-11-23T14:13:23+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/our-firm/news/",
+          "lastmod": "2026-11-23T14:17:06+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/legal-services/",
+          "lastmod": "2026-11-17T18:34:50+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/legal-services/military-law/userra/",
+          "lastmod": "2026-11-17T18:34:50+00:00"
+        }
+      ]
+    },
+    {
+      "competitorId": "www-dcfesq-com",
+      "newUrls": [],
+      "removedUrls": [],
+      "updatedUrls": []
+    },
+    {
+      "competitorId": "www-evansfox-com",
+      "newUrls": [],
+      "removedUrls": [],
+      "updatedUrls": []
+    },
+    {
+      "competitorId": "www-jmlawfirm-com",
+      "newUrls": [],
+      "removedUrls": [],
+      "updatedUrls": []
+    }
+  ]
+}
