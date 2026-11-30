@@ -1,0 +1,156 @@
+{
+  "date": "2026-11-30",
+  "previousDate": "2026-11-23",
+  "diffs": [
+    {
+      "competitorId": "www-tullylegal-com",
+      "newUrls": [],
+      "removedUrls": [
+        {
+          "url": "https://www.tullylegal.com/attorneys/elaina-meyer/",
+          "lastmod": "2026-10-02T19:49:13+00:00"
+        }
+      ],
+      "updatedUrls": [
+        {
+          "url": "https://www.tullylegal.com/resources/articles/",
+          "lastmod": "2026-11-27T15:48:05+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/resources/articles/what-happens-when-there-is-a-failed-drug-test-in-the-military/",
+          "lastmod": "2026-11-27T15:28:51+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/resources/articles/does-my-military-disability-qualify-for-retirement-pay/",
+          "lastmod": "2026-11-27T15:37:58+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/resources/articles/what-to-do-if-you-get-a-call-from-child-protective-services/",
+          "lastmod": "2026-11-27T15:45:40+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/resources/articles/what-happens-when-a-federal-employee-fails-a-background-check/",
+          "lastmod": "2026-11-27T15:48:05+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/guide-to-obtaining-a-medical-military-discharge/",
+          "lastmod": "2026-11-27T15:30:25+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/attorneys/",
+          "lastmod": "2026-11-24T18:18:19+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/attorneys/nicholas-radom/",
+          "lastmod": "2026-11-24T18:18:19+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/our-firm/events/",
+          "lastmod": "2026-11-25T20:58:51+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/our-firm/events/cle-duties-to-clients-2/",
+          "lastmod": "2026-11-25T20:58:37+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/our-firm/events/identifying-the-basis-of-your-eeo-complaint-and-filing-your-informal-eeo-complaint-2026/",
+          "lastmod": "2026-11-25T20:58:41+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/our-firm/events/new-virginia-workplace-protections-how-recent-laws-may-impact-your-rights/",
+          "lastmod": "2026-11-25T20:58:47+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/our-firm/events/navigating-administrative-separation-boards-insights-from-a-seasoned-litigator-2026/",
+          "lastmod": "2026-11-25T20:58:51+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/locations/",
+          "lastmod": "2026-11-30T15:07:49+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/locations/albany-ny/",
+          "lastmod": "2026-11-25T13:51:45+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/locations/austin-tx/",
+          "lastmod": "2026-11-25T14:21:39+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/locations/buffalo-ny/",
+          "lastmod": "2026-11-25T21:21:37+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/locations/columbus-oh/",
+          "lastmod": "2026-11-25T21:36:34+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/locations/houston-tx/",
+          "lastmod": "2026-11-25T22:23:34+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/locations/washington-dc/legal-services/security-clearance-representation/",
+          "lastmod": "2026-11-27T15:07:24+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/locations/washington-dc/legal-services/military-law/",
+          "lastmod": "2026-11-27T15:07:54+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/locations/houston-tx/legal-services/federal-employment/",
+          "lastmod": "2026-11-27T15:18:23+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/locations/jackson-ms/",
+          "lastmod": "2026-11-30T14:29:32+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/locations/ladera-ranch-ca/",
+          "lastmod": "2026-11-30T14:46:14+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/locations/manhattan-ny/",
+          "lastmod": "2026-11-30T15:07:49+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/legal-services/",
+          "lastmod": "2026-11-27T15:35:55+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/legal-services/security-clearance-representation/security-clearance-issues-for-dual-citizens/",
+          "lastmod": "2026-11-27T15:24:05+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/legal-services/military-law/medical-evaluation-boards/",
+          "lastmod": "2026-11-27T15:31:57+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/legal-services/military-law/veoa/",
+          "lastmod": "2026-11-27T15:35:55+00:00"
+        }
+      ]
+    },
+    {
+      "competitorId": "www-dcfesq-com",
+      "newUrls": [],
+      "removedUrls": [],
+      "updatedUrls": []
+    },
+    {
+      "competitorId": "www-evansfox-com",
+      "newUrls": [],
+      "removedUrls": [
+        {
+          "url": "https://www.evansfox.com/tag/employee-record/"
+        }
+      ],
+      "updatedUrls": []
+    },
+    {
+      "competitorId": "www-jmlawfirm-com",
+      "newUrls": [],
+      "removedUrls": [],
+      "updatedUrls": []
+    }
+  ]
+}
