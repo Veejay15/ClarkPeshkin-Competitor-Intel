@@ -1,0 +1,183 @@
+{
+  "date": "2026-12-07",
+  "previousDate": "2026-11-30",
+  "diffs": [
+    {
+      "competitorId": "www-tullylegal-com",
+      "newUrls": [
+        {
+          "url": "https://www.tullylegal.com/resources/articles/facing-a-quality-assurance-investigation-what-dod-healthcare-providers-need-to-know-before-they-say-a-word/",
+          "lastmod": "2026-12-01T13:14:06+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/resources/articles/understanding-the-military-disability-evaluation-system-what-every-service-member-should-know/",
+          "lastmod": "2026-12-01T13:14:27+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/resources/articles/ask-the-attorney-reemployment-rights-of-veterans-and-service-members-under-userra/",
+          "lastmod": "2026-12-01T14:00:49+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/resources/articles/bar-association-of-erie-county-bulletin-the-burdened-privilege-of-defining-legal-practice-cannot-be-delegated-to-ai/",
+          "lastmod": "2026-12-01T15:24:26+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/resources/articles/failed-a-military-drug-test-heres-what-you-need-to-know/",
+          "lastmod": "2026-12-04T13:23:50+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/resources/articles/making-sure-the-house-wins-how-to-keep-sports-gambling-from-negatively-impacting-family-relationships/",
+          "lastmod": "2026-12-07T20:04:45+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/resources/articles/holiday-office-parties-when-workplace-misconduct-becomes-a-crime/",
+          "lastmod": "2026-12-07T20:27:09+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/jobs/director-of-human-resources-448/",
+          "lastmod": "2026-12-01T13:35:42+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/our-firm/news/albany-county-dcyf-details-cps-process-after-colonie-school-record-mix-up-investigation/",
+          "lastmod": "2026-12-04T15:18:09+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/our-firm/news/gov-hochul-signs-five-year-ban-on-ai-chatbot-toys-in-new-york/",
+          "lastmod": "2026-12-04T15:20:20+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/our-firm/news/expert-explains-how-execution-of-2009-fort-hood-shooter-nidal-hasan-will-be-carried-out/",
+          "lastmod": "2026-12-04T15:22:48+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/our-firm/news/state-police-increase-dwi-patrols-through-sunday-ahead-of-thanksgiving/",
+          "lastmod": "2026-12-04T15:24:42+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/our-firm/news/vetcon-tully-rinckey-celebrates-10-years-of-supporting-veteran-owned-businesses/",
+          "lastmod": "2026-12-04T15:26:54+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/our-firm/news/the-trump-administration-accidentally-published-a-website-for-an-ai-reserve-force/",
+          "lastmod": "2026-12-04T16:06:23+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/our-firm/news/former-buffalo-police-commissioner-recalls-ar-15-carnage-as-supreme-court-reviews-gun-ban/",
+          "lastmod": "2026-12-04T16:08:25+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/our-firm/news/hasan-execution-could-set-precedent-and-reshape-military-execution-methods-legal-expert-says/",
+          "lastmod": "2026-12-07T16:56:56+00:00"
+        }
+      ],
+      "removedUrls": [
+        {
+          "url": "https://www.tullylegal.com/resources/articles/making-sure-the-house-wins-how-sports-gambling-can-negatively-impact-your-family-relationships/",
+          "lastmod": "2024-03-20T13:35:42+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/our-firm/news/san-diego-source-announces-steve-herricks-promotion-to-managing-partner-of-tully-rinckey-pllcs-san-diego-office/",
+          "lastmod": "2023-04-24T16:50:12+00:00"
+        }
+      ],
+      "updatedUrls": [
+        {
+          "url": "https://www.tullylegal.com/resources/articles/",
+          "lastmod": "2026-12-07T20:27:09+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/jobs/",
+          "lastmod": "2026-12-01T13:35:42+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/locations/",
+          "lastmod": "2026-12-07T15:53:54+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/locations/rochester-ny/",
+          "lastmod": "2026-12-02T22:18:43+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/locations/syracuse-ny/",
+          "lastmod": "2026-12-04T21:09:20+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/locations/saratoga-springs-ny/",
+          "lastmod": "2026-12-04T21:16:00+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/locations/buffalo-ny/",
+          "lastmod": "2026-12-04T21:26:21+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/locations/austin-tx/",
+          "lastmod": "2026-12-04T21:27:43+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/locations/washington-dc/",
+          "lastmod": "2026-12-07T15:53:54+00:00"
+        },
+        {
+          "url": "https://www.tullylegal.com/our-firm/news/",
+          "lastmod": "2026-12-07T16:56:56+00:00"
+        }
+      ]
+    },
+    {
+      "competitorId": "www-dcfesq-com",
+      "newUrls": [],
+      "removedUrls": [],
+      "updatedUrls": []
+    },
+    {
+      "competitorId": "www-evansfox-com",
+      "newUrls": [
+        {
+          "url": "https://www.evansfox.com/molst-health-care-proxy-power-of-attorney/",
+          "lastmod": "2026-12-01T20:05:29+00:00"
+        },
+        {
+          "url": "https://www.evansfox.com/empire-merchants-north-closing-supplier-alert/",
+          "lastmod": "2026-12-04T20:10:09+00:00"
+        }
+      ],
+      "removedUrls": [],
+      "updatedUrls": [
+        {
+          "url": "https://www.evansfox.com/",
+          "lastmod": "2026-12-02T21:41:12+00:00"
+        },
+        {
+          "url": "https://www.evansfox.com/attorneys/",
+          "lastmod": "2026-12-02T21:37:48+00:00"
+        },
+        {
+          "url": "https://www.evansfox.com/practice-areas/litigation/",
+          "lastmod": "2026-12-02T21:39:16+00:00"
+        },
+        {
+          "url": "https://www.evansfox.com/firm-overview/",
+          "lastmod": "2026-12-02T21:40:11+00:00"
+        },
+        {
+          "url": "https://www.evansfox.com/james-brennan/",
+          "lastmod": "2026-12-02T21:42:16+00:00"
+        },
+        {
+          "url": "https://www.evansfox.com/topics/elder-law-vlogs/",
+          "lastmod": "2026-12-01T20:05:29+00:00"
+        },
+        {
+          "url": "https://www.evansfox.com/topics/uncategorized/",
+          "lastmod": "2026-12-04T20:10:09+00:00"
+        }
+      ]
+    },
+    {
+      "competitorId": "www-jmlawfirm-com",
+      "newUrls": [],
+      "removedUrls": [],
+      "updatedUrls": []
+    }
+  ]
+}
